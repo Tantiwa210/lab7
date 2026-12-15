@@ -16,10 +16,10 @@ double findYComponent(double l1, double l2, double a1, double a2){
 double pythagoras(double xcomp, double ycomp){
     return sqrt(xcomp * xcomp + ycomp * ycomp);
     void showResult(double length, double direction){
-        cout <<" _______________\n" <<;
+        cout <<"%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n" <<;
         cout << "length of the first vector" << length << "\n";
         cout << "direction of the first vector (deg)" << direction << "\n";
-        cout << "_______________\n"<<;
+        cout << "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n"<<;
 
         
 }
